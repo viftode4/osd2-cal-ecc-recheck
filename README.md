@@ -18,3 +18,7 @@ Controls: tiny.csv (extended Hamming [8,4]) and bch-controls.csv (BCH 31,16) che
 Files: grid.csv (replay, 30 cells), SCORE.md (pre-registered scoring), RESULTS.sha256 (checksums), matrices/ (16 parity-check matrices; FIXTURES-LICENSE is MIT).
 
 If your number differs, open an issue here.
+
+Cross-check (30 cells): `sionna-grid-30cells.csv` is Sionna 1.2.1 `OSDecoder(t=2)` at 4,096 frames per cell (`osd2_check.py`, batch 256). `COMPARE.md` compares each cell with `grid.csv` by frame-error z-score. Run `python3 -I compare.py > COMPARE.md`. Non-systematic cells are not counted as agreeing until the candidate-rule question in NVlabs/sionna#1230 is answered.
+
+Made by SLIME
